@@ -76,7 +76,61 @@ Until you use Reclaim.ai or an equivalent, every slot in your calendar is an inv
 
 ---
 
-## 🛠️ Generate the Full Report Locally
+## 🆓 Free Tools Worth Knowing
+
+Not everything costs money. These tools are either fully free or have a free tier that's genuinely useful — not the fake "free" that locks every useful feature behind a paywall.
+
+### Communication & Meetings
+| Tool | Free Tier | Why It's Worth It |
+|---|---|---|
+| [Discord](https://discord.com) | Fully free | Unlimited messages, voice, video — no limits |
+| [Google Meet](https://meet.google.com) | Free (60 min limit lifted for 1:1s) | No install required, works everywhere |
+| [Loom](https://www.loom.com) | 25 videos free | The fastest way to replace a meeting |
+| [Jitsi Meet](https://meet.jit.si) | Fully free, open-source | Self-hostable, no account needed |
+
+### Documentation & Notes
+| Tool | Free Tier | Why It's Worth It |
+|---|---|---|
+| [Notion](https://www.notion.so) | Free for personal use | Full feature set solo, blocks for teams |
+| [Obsidian](https://obsidian.md) | Free for personal use | Local-first, privacy-respecting, unlimited |
+| [Outline](https://www.getoutline.com) | Open-source (self-host) | Team wiki, clean UI, Markdown-native |
+| [HackMD](https://hackmd.io) | Free tier available | Real-time collaborative Markdown |
+
+### Project Management
+| Tool | Free Tier | Why It's Worth It |
+|---|---|---|
+| [Linear](https://linear.app) | Free up to 250 issues | The best PM tool at any price |
+| [GitHub Projects](https://github.com/features/issues) | Free with GitHub | Native to your codebase, no context switch |
+| [Trello](https://trello.com) | Free (10 boards) | Simple Kanban, zero learning curve |
+| [Plane](https://plane.so) | Open-source (self-host) | Linear-like, fully free if self-hosted |
+
+### Productivity & Scheduling
+| Tool | Free Tier | Why It's Worth It |
+|---|---|---|
+| [Cal.com](https://cal.com) | Free & open-source | Calendly alternative, self-hostable |
+| [Clockify](https://clockify.me) | Fully free | Time tracking for remote workers |
+| [Pomofocus](https://pomofocus.io) | Fully free | Browser-based Pomodoro timer |
+| [WorldTimeBuddy](https://www.worldtimebuddy.com) | Fully free | Time zone overlap finder — indispensable |
+
+### Developer Tools
+| Tool | Free Tier | Why It's Worth It |
+|---|---|---|
+| [GitHub Copilot](https://github.com/features/copilot) | Free for students & OSS | The single biggest productivity unlock |
+| [Cursor](https://www.cursor.com) | Free hobby tier | AI-native editor, agent mode included |
+| [VS Code](https://code.visualstudio.com) | Fully free | Still the most extensible editor alive |
+| [Warp](https://www.warp.dev) | Free tier | AI-powered terminal — obsoletes your shell habits |
+
+### Design
+| Tool | Free Tier | Why It's Worth It |
+|---|---|---|
+| [Figma](https://www.figma.com) | Free (3 projects) | Industry standard, free for most solo use |
+| [Canva](https://www.canva.com) | Generous free tier | Everything a non-designer needs |
+| [Excalidraw](https://excalidraw.com) | Fully free, open-source | Whiteboarding that doesn't get in the way |
+| [tldraw](https://www.tldraw.com) | Fully free | Collaborative whiteboard, real-time |
+
+---
+
+
 
 ```bash
 git clone https://github.com/karidasd/remote-work-tools-2026.git
