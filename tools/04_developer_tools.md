@@ -6,7 +6,7 @@ The developer workflow has been the most dramatically transformed category. The 
 
 ---
 
-## GitHub Copilot
+## [GitHub Copilot](https://github.com/features/copilot)
 
 **Then (2022):** Autocomplete on steroids. Suggested the next line of code. Impressive, but still line-by-line.
 
@@ -22,7 +22,7 @@ Key transformations:
 
 ---
 
-## Cursor
+## [Cursor](https://www.cursor.com)
 
 **Then (2023):** An AI-native code editor that challenged VS Code.
 
@@ -37,7 +37,7 @@ Key features:
 
 ---
 
-## Linear
+## [Linear](https://linear.app)
 
 **Then (2022):** A fast, opinionated project management tool for engineering teams.
 

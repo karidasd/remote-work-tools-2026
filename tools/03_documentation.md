@@ -6,7 +6,7 @@ Documentation used to be the thing nobody wanted to do. In 2026, AI writes the f
 
 ---
 
-## Notion
+## [Notion](https://www.notion.so)
 
 **Then (2022):** The all-in-one workspace that replaced 5 other tools. Still required humans to write everything.
 
@@ -22,7 +22,7 @@ Key transformations:
 
 ---
 
-## Confluence (Atlassian)
+## [Confluence](https://www.atlassian.com/software/confluence) (Atlassian)
 
 **Then (2022):** The enterprise documentation graveyard. Docs were created and never updated.
 
@@ -32,7 +32,7 @@ Key transformations:
 
 ---
 
-## Obsidian
+## [Obsidian](https://obsidian.md)
 
 **Then (2022):** A local-first markdown note-taking tool with a cult following.
 

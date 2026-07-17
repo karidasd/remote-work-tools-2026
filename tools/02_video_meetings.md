@@ -6,7 +6,7 @@ The pandemic forced everyone onto video calls. 2026 is the correction. Meetings 
 
 ---
 
-## Zoom
+## [Zoom](https://zoom.us)
 
 **Then (2022):** The default video call tool. Fatigue was real. Back-to-back calls with no breaks, no notes, no follow-up.
 
@@ -23,7 +23,7 @@ Key transformations:
 
 ---
 
-## Loom
+## [Loom](https://www.loom.com)
 
 **Then (2022):** Record your screen, send a link. Simple and effective.
 
@@ -39,7 +39,7 @@ Key transformations:
 
 ---
 
-## Google Meet
+## [Google Meet](https://meet.google.com)
 
 **Then (2022):** The Zoom alternative that nobody asked for.
 

@@ -6,7 +6,7 @@ The productivity conversation has matured. It's no longer about doing more — i
 
 ---
 
-## Calendly / Cal.com
+## [Calendly](https://calendly.com) / [Cal.com](https://cal.com)
 
 **Then (2022):** Scheduling links that eliminated the "when are you free?" email chain.
 
@@ -20,7 +20,7 @@ Key transformation: Your calendar is no longer a passive grid you fill. It's an 
 
 ---
 
-## Notion Calendar (formerly Cron)
+## [Notion Calendar](https://www.notion.so/product/calendar) (formerly Cron)
 
 **Then (2023):** The most beautifully designed calendar app ever made.
 
@@ -30,7 +30,7 @@ Key transformation: Your calendar is no longer a passive grid you fill. It's an 
 
 ---
 
-## Reclaim.ai
+## [Reclaim.ai](https://reclaim.ai)
 
 **Then (2022):** Smart scheduling that protects focus blocks.
 
@@ -45,7 +45,7 @@ Key features:
 
 ---
 
-## Raycast (macOS)
+## [Raycast](https://www.raycast.com) (macOS)
 
 **Then (2022):** A Spotlight replacement with extensions.
 

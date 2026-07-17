@@ -6,7 +6,7 @@ Design in 2026 is a conversation between designer and AI. The manual work — ex
 
 ---
 
-## Figma
+## [Figma](https://www.figma.com)
 
 **Then (2022):** The collaborative design tool that killed Sketch. Powerful but manual.
 
@@ -23,7 +23,7 @@ Key transformations:
 
 ---
 
-## Framer
+## [Framer](https://www.framer.com)
 
 **Then (2022):** A prototyping tool with code capabilities.
 
@@ -37,7 +37,7 @@ Key transformations:
 
 ---
 
-## Canva
+## [Canva](https://www.canva.com)
 
 **Then (2022):** Design for non-designers.
 

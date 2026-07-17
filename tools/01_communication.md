@@ -6,7 +6,7 @@ Communication was the first category to be completely redefined by AI. The shift
 
 ---
 
-## Slack
+## [Slack](https://slack.com)
 
 **Then (2022):** A channel-based messaging platform. Powerful but overwhelming. The average knowledge worker received 200+ Slack messages per day and spent 2-3 hours just reading and responding.
 
@@ -22,7 +22,7 @@ Key transformations:
 
 ---
 
-## Microsoft Teams
+## [Microsoft Teams](https://www.microsoft.com/en/microsoft-teams/group-chat-software)
 
 **Then (2022):** Zoom's corporate cousin. Heavy, slow, and feature-bloated.
 
@@ -37,7 +37,7 @@ Key transformations:
 
 ---
 
-## Discord
+## [Discord](https://discord.com)
 
 **Then (2022):** Gaming communities and crypto projects.
 
